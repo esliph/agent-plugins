@@ -1,5 +1,5 @@
 {
   "name": "engineering",
   "version": "0.1.0",
-  "description": "An engineering method as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary."
+  "description": "An engineering method as skills: architectural decisions and code style at the syntax level."
 }

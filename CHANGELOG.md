@@ -10,11 +10,13 @@ An entry is born in the PR that causes the change, not on the eve of the release
 
 ### Added
 
-- The `engineering` plugin: three skills — `architectural-decisions`,
-  `code-style` and `bounded-skill` — that Claude loads when a decision, a line
-  of code or a skill is on the table. Its own changelog is in
-  `plugins/engineering/CHANGELOG.md`.
+- The `engineering` plugin: two skills — `architectural-decisions` and
+  `code-style` — that Claude loads when a decision or a line of code is on the
+  table. Its own changelog is in `plugins/engineering/CHANGELOG.md`.
 - The `documentation` plugin: `doc-coauthoring` and `documentation`, copied
   from their authors, and the `crafting-effective-readmes` plugin as a
   dependency from another marketplace, which must be added before installing.
   Its own changelog is in `plugins/documentation/CHANGELOG.md`.
+- The `skill-design` plugin: the `bounded-skill` skill, which Claude loads when
+  a skill is created, edited or audited. Its own changelog is in
+  `plugins/skill-design/CHANGELOG.md`.

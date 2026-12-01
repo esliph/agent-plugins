@@ -15,5 +15,3 @@ An entry is born in the change that causes it, not on the eve of the release.
   cohesion, coupling, contracts, cost of abstractions and data layout.
 - The `code-style` skill: a code style standard at the syntax level, by topic —
   blank lines and comments.
-- The `bounded-skill` skill: designs a skill as a territory with a declared
-  boundary, so skills compose without referencing each other.

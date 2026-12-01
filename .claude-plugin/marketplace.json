@@ -1,6 +1,6 @@
 {
   "name": "esliph",
-  "description": "Claude Code plugins that bring a working method into the session as skills: engineering decisions and code style, and documentation that works for its reader.",
+  "description": "Claude Code plugins that bring a working method into the session as skills: engineering decisions and code style, documentation that works for its reader, and skills designed with a declared boundary.",
   "owner": {
     "name": "Esliph",
     "email": "esliph.dev@gmail.com"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "engineering",
-      "description": "An engineering method as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary.",
+      "description": "An engineering method as skills: architectural decisions and code style at the syntax level.",
       "version": "0.1.0",
       "source": "./plugins/engineering/plugin"
     },
@@ -21,6 +21,12 @@
       "dependencies": [
         { "name": "crafting-effective-readmes", "marketplace": "joshthomas-agent-skills" }
       ]
+    },
+    {
+      "name": "skill-design",
+      "description": "Design skills as territories with a declared boundary, so a set of skills composes without citing each other.",
+      "version": "0.1.0",
+      "source": "./plugins/skill-design/plugin"
     }
   ]
 }
