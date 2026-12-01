@@ -2,10 +2,9 @@
 
 Claude Code plugins maintained by esliph.
 
-| Plugin | Use it to |
-| ------ | --------- |
-
-No plugin is published yet.
+| Plugin                                         | Use it to                                                                                                                                                      |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`engineering`](plugins/engineering/README.md) | Bring an engineering method into the session as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary. |
 
 ## Install
 

@@ -5,5 +5,12 @@
     "name": "Dan Ruan",
     "email": "danrsaquetti@gmail.com"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "engineering",
+      "description": "An engineering method as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary.",
+      "version": "0.1.0",
+      "source": "./plugins/engineering/plugin"
+    }
+  ]
 }

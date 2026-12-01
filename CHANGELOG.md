@@ -7,3 +7,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 An entry is born in the PR that causes the change, not on the eve of the release.
 
 ## [Unreleased]
+
+### Added
+
+- The `engineering` plugin: three skills — `architectural-decisions`,
+  `code-style` and `bounded-skill` — that Claude loads when a decision, a line
+  of code or a skill is on the table. Its own changelog is in
+  `plugins/engineering/CHANGELOG.md`.
