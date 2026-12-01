@@ -2,19 +2,17 @@
 
 Claude Code plugins maintained by esliph.
 
-| Plugin                                     | Use it to                                                                                                                                          |
-| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`ownership`](plugins/ownership/README.md) | Declare, in one file, who owns each path of a repository and which files are generated — and have it checked in the Claude Code session and in CI. |
+| Plugin | Use it to |
+| ------ | --------- |
+
+No plugin is published yet.
 
 ## Install
 
 ```text
 /plugin marketplace add esliph/agent-plugins
-/plugin install ownership@esliph
+/plugin install <plugin>@esliph
 ```
-
-`ownership` runs its hooks on the machine's `node` (24 or later). Without Node, the hooks stay silent and
-block nothing.
 
 Each plugin's README covers its setup, commands and checks.
 

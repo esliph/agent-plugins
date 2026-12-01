@@ -1,13 +1,12 @@
-# Mirrors the `owner` field of the ownership files. One path, one owner.
-# Each plugin project is covered as a whole; its own .ownership.yml details it.
+# One path, one owner.
 
 docs/superpowers/ @esliph/engineering
 CONTRIBUTING.md @esliph/engineering
+AGENTS.md @esliph/engineering
 CLAUDE.md @esliph/engineering
+.claude/ @esliph/engineering
 CHANGELOG.md @esliph/engineering
 README.md @esliph/engineering
-.ownership.yml @esliph/engineering
-plugins/ownership/ @esliph/engineering
 .github/ @esliph/engineering
 .claude-plugin/ @esliph/engineering
 CODEOWNERS @esliph/engineering
