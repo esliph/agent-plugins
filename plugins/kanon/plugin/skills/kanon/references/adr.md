@@ -73,7 +73,7 @@ If the person asks to change frozen content, say in the reply that a superseding
 
 ## Supersession
 
-The new ADR carries `supersedes: <old>`. The old ADR gets `status: superseded` and `superseded-by: <new>` in the same edit. The old ADR's body is not touched.
+The new ADR carries `supersedes: <old>`. The old ADR gets `superseded-by: <new>` in the same edit. The old ADR's status stays as it is while the new ADR is `proposed`: it moves to `superseded` when the new ADR is accepted, or when the person asks, never before. The old ADR's body is not touched.
 
 ## A project without frontmatter
 
