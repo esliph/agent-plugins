@@ -77,7 +77,7 @@ A fact can belong to more than one artifact: split it, one item per artifact, an
 
 ## Artifacts
 
-Read only the references of the artifacts in play, and `references/adopt-and-seed.md` when a canon is set up or adopted.
+Read only the references of the artifacts in play, and `references/adopt-and-seed.md` whenever the project has no file yet for what is being written, or a canon is set up or adopted.
 
 | Artifact | Reference | Default path | Default prefix |
 | --- | --- | --- | --- |
