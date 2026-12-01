@@ -43,7 +43,7 @@ For each step: what changes, how to verify nothing broke, and whether it is reve
 
 ### 6. Record the new decision
 
-Update or create the ADR, marking the previous one as superseded. The next person to revisit this structure needs the context you reconstructed in step 1.
+Ask for the new decision to be recorded in the project's decision records as superseding the previous one. The next person to revisit this structure needs the context you reconstructed in step 1.
 
 ## Output
 

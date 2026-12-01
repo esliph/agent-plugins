@@ -1,6 +1,6 @@
 ---
 name: architectural-decisions
-description: 'Software engineering method driven by architectural decisions — trade-offs, cohesion and coupling, module boundaries, API and contract design, cost of abstractions and performance (data layout, cache, allocations, benchmarks). Use whenever the user asks to choose between approaches ("X or Y?", "is it worth creating an interface/layer/package?"), review the architecture or design of code, a PR, module or package, design a component, API, library or system, evaluate the cost of an abstraction, investigate or plan optimization and benchmarks, record a decision (ADR), plan a structural refactoring or migration, or ask questions about and study architecture and design concepts (cohesion, coupling, SOLID, dependency inversion, fluent API, overarchitecture, SoA, locality). Also use when the question seems simple or comes only with a pasted code snippet and a "what do you think?" — the good answer applies the method instead of improvising an opinion.'
+description: 'Software engineering method driven by architectural decisions — trade-offs, cohesion and coupling, module boundaries, API and contract design, cost of abstractions and performance (data layout, cache, allocations, benchmarks). Use whenever the user asks to choose between approaches ("X or Y?", "is it worth creating an interface/layer/package?"), review the architecture or design of code, a PR, module or package, design a component, API, library or system, evaluate the cost of an abstraction, investigate or plan optimization and benchmarks, write up a decision''s reasoning (context, options, consequences), plan a structural refactoring or migration, or ask questions about and study architecture and design concepts (cohesion, coupling, SOLID, dependency inversion, fluent API, overarchitecture, SoA, locality). Also use when the question seems simple or comes only with a pasted code snippet and a "what do you think?" — the good answer applies the method instead of improvising an opinion.'
 ---
 
 # Software Engineering Driven by Architectural Decisions
@@ -15,7 +15,7 @@ Before answering, identify which flow the request triggers. A request can combin
 
 | Flow               | Signals in the request                                                                                 | Typical deliverable                                                            | Reference                        |
 | ------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | -------------------------------- |
-| **A. Decision**    | "X or Y?", "is it worth…?", "which approach…", "should I use…", ADR request                            | Recommendation + trade-off matrix + reversal conditions                        | `references/flow-decision.md`    |
+| **A. Decision**    | "X or Y?", "is it worth…?", "which approach…", "should I use…", a decision to write down                            | Recommendation + trade-off matrix + reversal conditions                        | `references/flow-decision.md`    |
 | **B. Review**      | code, PR, diagram or description of something that already exists; "what do you think?", "is it ok?", "review" | Findings prioritized by severity, with evidence and fix                 | `references/flow-review.md`    |
 | **C. Design**      | "how to design…", "I want to create a package/API/service/system…", requirements for something new     | Conceptual model → responsibilities → contracts → boundaries → validation plan | `references/flow-design.md`     |
 | **D. Performance** | "it's slow", "how to optimize", "how much does it cost", SoA/AoS, cache, allocations, GC, benchmark, profiling | Ordered cost hypotheses + measurement plan + proposed change            | `references/flow-performance.md` |
@@ -29,7 +29,7 @@ Read only the reference for the triggered flow (and the supporting ones it point
 - `references/fundamentals.md` — the theory: decomposition, cohesion, coupling, contracts, packages, abstraction, trade-offs. It is the skill's "textbook".
 - `references/signal-catalog.md` — signals of under- and overarchitecture, with diagnosis, key question and intervention. Use in reviews.
 - `references/performance.md` — memory hierarchy, data layout, cost of abstractions in managed (JIT/GC) and native runtimes, benchmark methodology.
-- `references/templates.md` — templates for ADR, review report, API sheet, benchmark plan and migration plan.
+- `references/templates.md` — templates for review report, API sheet, benchmark plan and migration plan.
 
 ## 2. Calibrate the depth
 
@@ -37,7 +37,7 @@ The same flow comes in three sizes. Choose by the cost of being wrong, not by th
 
 - **Quick** — the decision is local and cheap to undo (function name, an `if` vs. a table, a helper). Answer in a few paragraphs: choice, main reason, when it would change. No templates.
 - **Standard** — affects a module or contract used by others. Run the steps of the flow and deliver the structure from section 5.
-- **Deep** — affects boundaries between packages, public API, central data layout, or was explicitly requested as a document/ADR. Run the full flow, use the matching template and do the red team from section 4 in writing.
+- **Deep** — affects boundaries between packages, public API, central data layout, or was explicitly requested as a document or a written decision. Run the full flow, use the matching template and do the red team from section 4 in writing.
 
 If the user explicitly asks for a format (ADR, checklist, just the answer), respect it.
 
@@ -81,7 +81,7 @@ Use labels to separate the nature of claims when they are mixed: **[fact]** (ver
 
 For code examples: use the user's language and domain. Without a hint, choose a widely known language suited to the topic (a systems language for memory layout and dispatch; a general-purpose one for design and APIs) and a neutral domain. The examples in `references/` are illustrative — translate them into the context of the question instead of copying them. Prefer short snippets that isolate the idea over complete implementations.
 
-For long deliverables (ADR, review report, design doc), use the template from `references/templates.md` and deliver it as a document when the environment allows.
+For long deliverables (review report, design doc), use the template from `references/templates.md` and deliver it as a document when the environment allows. A written decision follows the output rule of `references/flow-decision.md`.
 
 ## 6. Principles that guide judgment
 

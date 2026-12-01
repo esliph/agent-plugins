@@ -1,6 +1,6 @@
 # Flow A — Decision between alternatives
 
-Use when the user needs to choose: "X or Y?", "is it worth creating…?", "which structure/pattern/organization to use?", or asks for an ADR.
+Use when the user needs to choose: "X or Y?", "is it worth creating…?", "which structure/pattern/organization to use?", or asks for a decision to be written down.
 
 The goal is not to elect the "best in general" option, but the option that best serves **this** problem under **these** constraints — and to record what would make the choice change.
 
@@ -57,7 +57,7 @@ Every decision ends with the concrete trigger that reopens it: "If the number of
 
 - **Quick**: choice + dominant reason + revisit trigger, in prose.
 - **Standard**: structure from section 5 of SKILL.md, with a trade-off table.
-- **Deep / ADR**: ADR template from `templates.md`.
+- **Deep / written decision**: shape the decision with the ADR template the project keeps with its decision records, and ask for it to be recorded there. Do not create the record file or choose its number: filing, numbering and the links to other records belong to whoever keeps those records. Without a template in the project, deliver the decision's content — context, options, dominant criterion, consequences, revisit condition — and say the project has no record format yet.
 
 ## Condensed example
 

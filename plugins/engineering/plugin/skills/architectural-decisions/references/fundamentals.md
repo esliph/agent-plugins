@@ -454,7 +454,7 @@ A justified decision answers:
 5. What costs and risks it introduces.
 6. What consequences it will have for evolution.
 
-Recording this (ADR — _Architecture Decision Record_, see `templates.md`) avoids automatic adoption of patterns and allows the decision to be revisited when the context changes.
+Recording this (ADR — _Architecture Decision Record_) avoids automatic adoption of patterns and allows the decision to be revisited when the context changes.
 
 ### 8.3 Revisiting
 

@@ -4,62 +4,14 @@ Templates for standard or deep deliverables. Adapt to the case: remove sections 
 
 ## Contents
 
-1. ADR — Architecture decision record
-2. Architecture review report
-3. API / contract sheet
-4. Benchmark plan
-5. Migration plan
+1. Architecture review report
+2. API / contract sheet
+3. Benchmark plan
+4. Migration plan
 
 ---
 
-## 1. ADR — Architecture decision record
-
-```markdown
-# ADR-NNN: [Decision as a statement — e.g.: "Separate tax calculation into a domain module with no dependency on the ORM"]
-
-- **Status:** Proposed | Accepted | Superseded by ADR-XXX | Deprecated
-- **Date:** YYYY-MM-DD
-- **Scope:** [affected modules/packages]
-
-## Context
-
-The problem, the forces at play and the constraints (volume, performance, consumers, team, deadline).
-Verifiable facts separated from assumptions.
-
-## Decision
-
-What was decided, in 1–3 sentences, in the active voice.
-
-## Alternatives considered
-
-| Alternative        | Main benefit | Main cost/risk | Why not  |
-| ------------------ | ------------ | -------------- | -------- |
-| A                  |              |                | (chosen) |
-| B                  |              |                |          |
-| C — do nothing     |              |                |          |
-
-## Criteria
-
-The criteria used and which one dominated.
-
-## Consequences
-
-- **Positive:** what becomes easier.
-- **Negative:** what becomes harder or more expensive — and how it will be mitigated.
-- **Neutral:** changes that need to be communicated.
-
-## Validation
-
-Test, metric or benchmark that confirms the decision, and the result (or "pending").
-
-## Revisit triggers
-
-Concrete conditions that reopen this decision.
-```
-
----
-
-## 2. Architecture review report
+## 1. Architecture review report
 
 ```markdown
 # Review: [component/PR/module]
@@ -106,7 +58,7 @@ What was not seen and which findings are [inference].
 
 ---
 
-## 3. API / contract sheet
+## 2. API / contract sheet
 
 ````markdown
 # Contract: [Component name]
@@ -153,7 +105,7 @@ Versioning, what counts as a break, deprecation process.
 
 ---
 
-## 4. Benchmark plan
+## 3. Benchmark plan
 
 ```markdown
 # Benchmark: [precise question]
@@ -198,7 +150,7 @@ Explanation through the mechanism; if it contradicted the hypothesis, what that 
 
 ---
 
-## 5. Migration plan
+## 4. Migration plan
 
 ```markdown
 # Migration: [from X to Y]
