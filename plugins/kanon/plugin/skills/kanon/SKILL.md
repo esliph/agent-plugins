@@ -52,7 +52,7 @@ Three tie-breakers:
 - **NFR or constitution.** A property of the product is an NFR; a criterion for the team's decisions is a principle.
 - **ADR or CON.** Was there a choice among alternatives? Then it is an ADR, and a CON born of it cites the ADR.
 
-A fact can belong to more than one artifact: split it, one item per artifact, and link them.
+A fact goes to one artifact: the one it mostly is. When it also carries something that belongs elsewhere, write it once and say in the reply what else it holds, so the person decides whether to record that too.
 
 ## Conventions
 
