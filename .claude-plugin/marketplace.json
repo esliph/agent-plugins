@@ -2,15 +2,25 @@
   "name": "esliph",
   "description": "Claude Code plugins that bring a working method into the session as skills: engineering decisions and code style, and documentation that works for its reader.",
   "owner": {
-    "name": "Dan Ruan",
-    "email": "danrsaquetti@gmail.com"
+    "name": "Esliph",
+    "email": "esliph.dev@gmail.com"
   },
+  "allowCrossMarketplaceDependenciesOn": ["joshthomas-agent-skills"],
   "plugins": [
     {
       "name": "engineering",
       "description": "An engineering method as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary.",
       "version": "0.1.0",
       "source": "./plugins/engineering/plugin"
+    },
+    {
+      "name": "documentation",
+      "description": "Write documentation that works for its reader: a co-authoring workflow, the Diátaxis types, and audience-aware READMEs.",
+      "version": "0.1.0",
+      "source": "./plugins/documentation/plugin",
+      "dependencies": [
+        { "name": "crafting-effective-readmes", "marketplace": "joshthomas-agent-skills" }
+      ]
     }
   ]
 }

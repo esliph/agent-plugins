@@ -2,9 +2,10 @@
 
 Claude Code plugins maintained by esliph.
 
-| Plugin                                         | Use it to                                                                                                                                                      |
-| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`engineering`](plugins/engineering/README.md) | Bring an engineering method into the session as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary. |
+| Plugin                                             | Use it to                                                                                                                                                      |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`engineering`](plugins/engineering/README.md)     | Bring an engineering method into the session as skills: architectural decisions, code style at the syntax level, and skills designed with a declared boundary. |
+| [`documentation`](plugins/documentation/README.md) | Write documentation that works for its reader: a co-authoring workflow, the Diátaxis types, and audience-aware READMEs.                                        |
 
 ## Install
 
