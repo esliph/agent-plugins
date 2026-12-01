@@ -27,6 +27,12 @@
       "description": "Design skills as territories with a declared boundary, so a set of skills composes without citing each other.",
       "version": "0.1.0",
       "source": "./plugins/skill-design/plugin"
+    },
+    {
+      "name": "kanon",
+      "description": "Keep a project's canon straight: constitution, vision, glossary, decisions, debt and requirements, in the project's own conventions. Guides, checks and reports; never blocks.",
+      "version": "0.1.0",
+      "source": "./plugins/kanon/plugin"
     }
   ]
 }

@@ -17,3 +17,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   marketplace, which must be added before installing.
 - The `skill-design` plugin. See
   [its changelog](plugins/skill-design/CHANGELOG.md).
+- The `kanon` plugin. See [its changelog](plugins/kanon/CHANGELOG.md).
