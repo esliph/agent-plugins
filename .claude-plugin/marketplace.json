@@ -1,6 +1,6 @@
 {
   "name": "esliph",
-  "description": "",
+  "description": "Claude Code plugins that bring a working method into the session as skills: engineering decisions and code style, and documentation that works for its reader.",
   "owner": {
     "name": "Dan Ruan",
     "email": "danrsaquetti@gmail.com"
