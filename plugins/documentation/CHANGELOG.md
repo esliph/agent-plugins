@@ -1,10 +1,7 @@
 # Changelog
 
-This file is aimed at whoever **uses** the `documentation` plugin. Single test:
-if an entry only makes sense to whoever wrote the skill, it does not belong here.
+Changes to the `documentation` plugin that whoever uses it can see.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
-
-An entry is born in the change that causes it, not on the eve of the release.
 
 ## [Unreleased]
 

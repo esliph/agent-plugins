@@ -16,9 +16,3 @@ by name.
 ```
 
 The plugin has no toolchain and needs nothing on the machine.
-
-## Working on it
-
-Each skill is a folder under `plugin/skills/`, with a `SKILL.md` and, when it
-needs more, a `references/` folder it loads on demand. A change a reader of the
-skill would notice goes into [`CHANGELOG.md`](CHANGELOG.md).

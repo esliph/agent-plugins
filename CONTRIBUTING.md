@@ -1,53 +1,52 @@
 # How to contribute
 
-This repository is a marketplace of Claude Code plugins.
+This repository is a marketplace of Claude Code plugins. Each plugin is a folder
+under `plugins/<name>/`, and what Claude Code installs is its `plugin/`
+directory.
 
 ## The environment
 
-Each plugin is a project under `plugins/<name>/`, with its own toolchain. The
-root has none: it needs only a POSIX shell with `awk` to run `./spur` — on
-Windows, Git Bash or WSL. What a plugin's toolchain needs is in its `README.md`.
-Every command is a task of `./spur`, the runner vendored at the root:
-`./spur --list` shows the root's tasks, and `../../spur --list` from a plugin
-project shows that plugin's. Dependencies come in with `./spur install`:
+Commands run through `./spur`, the task runner committed at the root. It needs a
+POSIX shell with `awk`; on Windows, Git Bash or WSL. `./spur --list` shows the
+tasks.
 
-```bash
-./spur install
-./spur plugins
-./spur check
-```
+## Add a plugin
 
-## Adding a plugin
+1. Create `plugins/<name>/plugin/.claude-plugin/plugin.json` with the plugin's
+   `name`, `version` and `description`.
+2. Put what the plugin ships beside it, inside `plugin/`: one folder per skill
+   under `plugin/skills/`, each with a `SKILL.md` and, when it needs more, a
+   `references/` folder.
+3. Write `plugins/<name>/README.md` for whoever installs the plugin: what each
+   skill is for and how to install it.
+4. Create `plugins/<name>/CHANGELOG.md` with an `[Unreleased]` section that
+   lists what the plugin adds.
+5. Add an entry to `.claude-plugin/marketplace.json` with
+   `source: ./plugins/<name>/plugin` and the same `version` and `description`
+   as `plugin.json`.
+6. Add a row to the plugin table in the root `README.md`, and an entry to the
+   root `CHANGELOG.md`.
 
-A plugin is a project under `plugins/<name>/`, and what is installed is its
-`plugin/` directory. The minimum:
+## Change a skill
 
-- `plugins/<name>/plugin/.claude-plugin/plugin.json`, and what the plugin ships
-  (`skills/`, `commands/`, `agents/`, `hooks/`) beside it, inside `plugin/`;
-- `plugins/<name>/README.md` for whoever installs, and `CHANGELOG.md`;
-- one entry in `.claude-plugin/marketplace.json` with
-  `source: ./plugins/<name>/plugin`, and one row in the root `README.md`.
+A skill written here is edited in place.
 
-A plugin with code adds its own toolchain in the project (a `package.json`, a
-`pyproject.toml`) and a `.github/workflows/plugin-<name>.yml`. Tests,
-documentation and toolchain stay outside `plugin/`.
+A skill copied from another repository is never edited here. To update it, copy
+the newer upstream version over it and move the source link in the plugin's
+`README.md` to the commit it was copied from. Keep the license file beside the
+skill.
 
-A plugin with commands of its own keeps them in a `Spurfile` in its project,
-each task calling its tools directly; its workflow runs them through
-`../../spur`. Which tasks it has is the plugin's call. The root `Spurfile` knows
-two names and requires neither: `./spur install` runs the plugin's `install`,
-and `./spur plugins` runs its `check`. A plugin with no `Spurfile`, or without
-one of those tasks, is skipped with a notice. The root `Spurfile` lists the
-plugin in `PLUGINS`, after any plugin it depends on.
+## Record the change
 
-## Commits and changes
+A change that whoever uses a plugin can see goes in that plugin's
+`CHANGELOG.md`, in the same commit that makes it. If an entry only makes sense
+to whoever wrote the skill, it does not belong there.
 
-- A commit message uses the form `type(scope): subject`.
-- Run `./spur check` before you open a pull request.
-- A change that whoever uses a plugin can see goes in that plugin's
-  `CHANGELOG.md`.
+The root `CHANGELOG.md` records changes to the marketplace itself: a plugin
+added, removed or renamed, or a new dependency on another marketplace.
 
-## Language
+## Before you open a pull request
 
-Everything versioned here is English: prose, comments, test names and
-commit messages.
+- The commit message uses the form `type(scope): subject`.
+- Everything versioned is English: prose, comments and commit messages.
+- `./spur check` passes.

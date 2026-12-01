@@ -15,19 +15,6 @@ Claude Code plugins maintained by esliph.
 /plugin install <plugin>@esliph
 ```
 
-Each plugin's README covers its setup, commands and checks.
+A plugin that depends on another marketplace says which one in its README.
 
-## Contributing
-
-Each plugin is a project under `plugins/<name>/`, with its own toolchain and
-tests; its README says how to work on it. From the root, for every plugin at
-once:
-
-```bash
-./spur install
-./spur plugins
-```
-
-`./spur` is the command runner committed at the root; it needs a POSIX shell
-with `awk` (on Windows, Git Bash or WSL), and `./spur --list` shows every task.
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening a pull request.
+To work on this repository, see [`CONTRIBUTING.md`](CONTRIBUTING.md).

@@ -35,9 +35,3 @@ its license beside it:
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | `doc-coauthoring` | [`anthropics/skills`](https://github.com/anthropics/skills/tree/00756142ab04c82a447693cf373c4e0c554d1005/skills/doc-coauthoring) | Apache 2.0 |
 | `documentation`   | [`mcollina/skills`](https://github.com/mcollina/skills/tree/3e2ffbb90fda9e31d84011c765252b00bfc2d4d6/skills/documentation)       | MIT        |
-
-## Working on it
-
-A copied skill changes by copying the newer upstream version, never by editing
-it here; the link above then moves to the commit it was copied from. A change a
-reader of the skill would notice goes into [`CHANGELOG.md`](CHANGELOG.md).
