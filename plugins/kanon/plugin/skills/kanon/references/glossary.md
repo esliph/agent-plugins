@@ -2,7 +2,7 @@
 
 One file, one entry per term. The reader is whoever meets a domain word in code, a requirement or a review and needs to know what it means here, and what it does not mean.
 
-Default path: `docs/GLOSSARY.md`. A term is its own identity: the glossary has no IDs.
+Default path: `docs/charter/glossary.md`. A term is its own identity: the glossary has no IDs.
 
 ## Template
 

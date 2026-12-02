@@ -16,7 +16,7 @@ something is the way it is. You can also call it by name.
 | --------------------------- | ----------------------------------------------- | -------------------------------------- |
 | Constitution                | What is inviolable here?                        | `docs/charter/constitution.md`         |
 | Vision                      | Who is it for, what problem, what is success?   | `docs/charter/vision.md`               |
-| Glossary                    | What does this word mean here?                  | `docs/GLOSSARY.md`                     |
+| Glossary                    | What does this word mean here?                  | `docs/charter/glossary.md`             |
 | Architecture decision (ADR) | Why this and not that?                          | `docs/decisions/adrs/NNNN-title.md`    |
 | Open decision               | What has not been decided yet?                  | `docs/decisions/open.md`               |
 | Technical debt              | What shortcut did we take, and when do we pay?  | `docs/decisions/debt/TD-NNNN-title.md` |

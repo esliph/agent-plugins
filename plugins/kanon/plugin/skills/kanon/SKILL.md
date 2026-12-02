@@ -83,7 +83,7 @@ Read only the references of the artifacts in play, and `references/adopt-and-see
 | --- | --- | --- | --- |
 | Constitution | `references/constitution.md` | `docs/charter/constitution.md` | `P` (principles) |
 | Vision | `references/vision.md` | `docs/charter/vision.md` | none |
-| Glossary | `references/glossary.md` | `docs/GLOSSARY.md` | none |
+| Glossary | `references/glossary.md` | `docs/charter/glossary.md` | none |
 | ADR | `references/adr.md` | `docs/decisions/adrs/NNNN-title.md` | none (number) |
 | Open decision | `references/open-decisions.md` | `docs/decisions/open.md` | `OD` |
 | Technical debt | `references/debt.md` | `docs/decisions/debt/TD-NNNN-title.md` | `TD` |
