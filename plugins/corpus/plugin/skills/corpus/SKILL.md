@@ -103,7 +103,7 @@ The skill never settles a disagreement on its own. Fixing the product, or the so
 
 ## Episodes
 
-Read only the reference of the episode in play.
+One run does the episode that was asked for. When it ends, report and offer the next episode; do not start it unasked. Read only the reference of the episode in play.
 
 | Episode | When it happens | Reference |
 | --- | --- | --- |
