@@ -8,6 +8,7 @@ Claude Code plugins maintained by esliph.
 | [`documentation`](plugins/documentation/README.md) | Write documentation that works for its reader: a co-authoring workflow, the Diátaxis types, and audience-aware READMEs.                             |
 | [`skill-design`](plugins/skill-design/README.md)   | Design skills as territories with a declared boundary, so a set of skills composes without citing each other.                                       |
 | [`kanon`](plugins/kanon/README.md)                 | Keep a project's canon straight — constitution, vision, glossary, decisions, debt and requirements — in its own conventions, without ever blocking. |
+| [`corpus`](plugins/corpus/README.md)               | Build and maintain the corpus a product's AI agent answers its users from — public surface only, in their words, every fact traced to its source.   |
 
 ## Install
 

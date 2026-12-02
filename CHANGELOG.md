@@ -18,3 +18,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The `skill-design` plugin. See
   [its changelog](plugins/skill-design/CHANGELOG.md).
 - The `kanon` plugin. See [its changelog](plugins/kanon/CHANGELOG.md).
+- The `corpus` plugin. See [its changelog](plugins/corpus/CHANGELOG.md).

@@ -33,6 +33,12 @@
       "description": "Keep a project's canon straight: constitution, vision, glossary, decisions, debt and requirements, in the project's own conventions. Guides, checks and reports; never blocks.",
       "version": "0.1.0",
       "source": "./plugins/kanon/plugin"
+    },
+    {
+      "name": "corpus",
+      "description": "Build and maintain the corpus a product's AI agent answers its users from: the public surface only, in the users' words, every fact traced to its source, checked against real questions.",
+      "version": "0.1.0",
+      "source": "./plugins/corpus/plugin"
     }
   ]
 }
