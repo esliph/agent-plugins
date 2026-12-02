@@ -2,7 +2,7 @@
 
 One file. The reader is whoever plans, reviews or decides in the project and needs the criteria that no plan may break: what is inviolable here.
 
-Default path: `docs/CONSTITUTION.md`. A principle is numbered `P1`, `P2`… (the project's own scheme wins).
+Default path: `docs/charter/constitution.md`. A principle is numbered `P1`, `P2`… (the project's own scheme wins).
 
 ## Template
 

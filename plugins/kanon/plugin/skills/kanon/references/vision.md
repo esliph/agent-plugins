@@ -2,7 +2,7 @@
 
 One file, one page. The reader is whoever joins the project or weighs a change against its purpose, and needs three answers: what problem it solves, for whom, and how success is told.
 
-Default path: `docs/VISION.md`.
+Default path: `docs/charter/vision.md`.
 
 ## Template
 
