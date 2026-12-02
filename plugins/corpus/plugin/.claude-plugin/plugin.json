@@ -1,0 +1,5 @@
+{
+  "name": "corpus",
+  "version": "0.1.0",
+  "description": "Build and maintain the corpus a product's AI agent answers its users from: the public surface only, in the users' words, every fact traced to its source, checked against real questions."
+}
