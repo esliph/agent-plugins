@@ -35,7 +35,8 @@ Every episode applies these.
 1. **Public surface only.** The project's declaration says what is public. With no declaration for a surface, ask before writing about it. A rule kept for security stays out even where the user meets it: the document says what the user sees ("the operation could not be completed"), never the internal reason.
    - A rule on the declaration's **protected list** is written only as the user sees it, with no value and no reason.
    - A limit, threshold or refusal that is not on the list and could be protective is asked about. Write nothing about it until the person answers, then record the answer in the declaration.
-   - A limit that is public surface, such as an API's rate limit that callers need, is documented in full.
+   - Whenever a person says a rule is protected or public, in any episode and whatever else they asked for, record it in the declaration in that run. Read the list first: add the rule unless the list names that very rule. A neighbouring rule does not cover it, and a claim that it is already covered is checked against the file, not assumed.
+   - A rule the user meets that no one would keep for protection is public surface and is documented in full, even when no screen shows its number: how long a room booking lasts, how many guests a room takes, an API's rate limit that callers need.
 2. **The user's vocabulary first.** Where the product's own term differs from the one users say, the document gives both, so a search with either word finds it.
 3. **One subject per document, and each stands alone.** It names the product area it is about and never relies on "see above" or on another document being retrieved with it.
 4. **Every fact is traced in the ledger.** A fact with no source is not written.
