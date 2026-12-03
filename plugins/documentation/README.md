@@ -7,7 +7,7 @@ by name.
 | Skill                            | Use it to                                                                                                                 |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | `/documentation:doc-coauthoring` | Write a spec, proposal or decision doc in three stages: gather context, build it section by section, test it on a reader. |
-| `/documentation:documentation`   | Write, review or reorganize docs by Diátaxis type: tutorial, how-to guide, reference or explanation.                      |
+| `/documentation:diataxis`        | Classify, write or reorganize docs by Diátaxis type: tutorial, how-to guide, reference or explanation.                    |
 | `crafting-effective-readmes`     | Write or improve a README matched to its audience and to the kind of project.                                             |
 
 `crafting-effective-readmes` is not part of this plugin: it is its own plugin, by
@@ -31,7 +31,7 @@ The plugin has no toolchain and needs nothing on the machine.
 The two skills in this plugin are copies, kept as they were published, each with
 its license beside it:
 
-| Skill             | Source                                                                                                                           | License    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| `doc-coauthoring` | [`anthropics/skills`](https://github.com/anthropics/skills/tree/00756142ab04c82a447693cf373c4e0c554d1005/skills/doc-coauthoring) | Apache 2.0 |
-| `documentation`   | [`mcollina/skills`](https://github.com/mcollina/skills/tree/3e2ffbb90fda9e31d84011c765252b00bfc2d4d6/skills/documentation)       | MIT        |
+| Skill             | Source                                                                                                                                       | License                           |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| `doc-coauthoring` | [`anthropics/skills`](https://github.com/anthropics/skills/tree/00756142ab04c82a447693cf373c4e0c554d1005/skills/doc-coauthoring)             | Apache 2.0                        |
+| `diataxis`        | [`joshuadavidthomas/agent-skills`](https://github.com/joshuadavidthomas/agent-skills/tree/735bdc30b7eeca2330e2c1f61a5b82ffa3f0a8a9/diataxis) | MIT; reference pages CC BY-SA 4.0 |

@@ -5,6 +5,17 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- The `diataxis` skill, copied from Josh Thomas: classifies, writes and
+  reorganizes docs by Diátaxis type, and loads the pages of diataxis.fr it needs
+  as references.
+
+### Removed
+
+- The `documentation` skill, copied from Matteo Collina. `diataxis` replaces it:
+  call `/documentation:diataxis` where you called `/documentation:documentation`.
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
