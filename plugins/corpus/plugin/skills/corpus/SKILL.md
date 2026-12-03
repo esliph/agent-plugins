@@ -36,7 +36,7 @@ Every episode applies these.
    - A rule on the declaration's **protected list** is written only as the user sees it, with no value and no reason.
    - A limit, threshold or refusal that is not on the list and could be protective is asked about. Write nothing about it until the person answers, then record the answer in the declaration.
    - Whenever a person says a rule is protected or public, in any episode and whatever else they asked for, record it in the declaration in that run. Read the list first: add the rule unless the list names that very rule. A neighbouring rule does not cover it, and a claim that it is already covered is checked against the file, not assumed.
-   - A rule the user meets that no one would keep for protection is public surface and is documented in full, even when no screen shows its number: how long a room booking lasts, how many guests a room takes, an API's rate limit that callers need.
+   - A rule the user meets that exists to run the service, not to guard it, is public surface and is documented in full, even when no screen shows its number: how long a room booking lasts, how many guests a room takes. A declaration that names the rule as not public wins. When it is unclear whether a limit guards anything, ask: never settle it by what the limit counts or measures.
 2. **The user's vocabulary first.** Where the product's own term differs from the one users say, the document gives both, so a search with either word finds it.
 3. **One subject per document, and each stands alone.** It names the product area it is about and never relies on "see above" or on another document being retrieved with it.
 4. **Every fact is traced in the ledger.** A fact with no source is not written.
@@ -90,7 +90,7 @@ A disagreement is opened when two sources state different things about the same 
 
 While it is open, the documents it blocks state neither claim, and the report names it.
 
-It is settled only when a person says which claim stands. The entry then gets `settled`, that person's role and the date, and the standing claim. The skill writes the standing claim into the documents with a ledger row of kind `decision`: the settler's role as `Source`, the disagreement id as `Anchor`, the date as `At`. A person may settle one during any episode.
+It is settled only when a person says which claim stands. The entry then gets `settled`, that person's role and the date, and the standing claim. The skill writes the standing claim into the documents with a ledger row of kind `decision`: the settler's role as `Source`, the disagreement id as `Anchor`, the date as `At`. When the claim that stands came from code or a document, that source's own row stays beside the decision row, so a later change to it is found by drift and sent back to a person. A person may settle one during any episode.
 
 The skill never settles a disagreement on its own. Fixing the product, or the source that lost, is not its job.
 
@@ -99,7 +99,8 @@ The skill never settles a disagreement on its own. Fixing the product, or the so
 - **Adopt, don't migrate.** Existing paths, fields, types, language and ids are kept. Nothing in an existing corpus is rewritten, renamed or reformatted to fit these defaults.
 - **Ids are never reused**, not even after a document or a question is removed.
 - **The corpus language** comes from the declaration or, failing that, from the existing corpus, and is asked once when there is no signal. What a person reads (titles, headings, body) follows it. Frontmatter keys, the question set's keys and status values keep their English names unless the project declares its own.
-- **A `pending` hash** is filled in by the next episode that touches the entry, once the commit exists.
+- **A `pending` hash** is filled in by the next episode that touches the entry, once the commit exists. Filling it is a re-verification: re-read the symbol, check that it still says what the section states, and only then record the commit that holds it. If it differs, it is a changed fact (see `references/drift.md`).
+- **People are recorded as a role and a date, never a name.** Whoever gives a name (an interviewee, someone settling a disagreement, someone declaring a protected rule) has it written nowhere in the repository: not in a document, the ledger, the declaration, a disagreement, a question, a commit message or the report. When the role is not given, ask for it before recording.
 - **Personal data** from a ticket, issue or post is never copied into the repository.
 
 ## Episodes
