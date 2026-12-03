@@ -15,7 +15,7 @@
     {
       "name": "documentation",
       "description": "Write documentation that works for its reader: a co-authoring workflow, the Diátaxis types, and audience-aware READMEs.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "./plugins/documentation/plugin"
     },
     {
