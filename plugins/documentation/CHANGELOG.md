@@ -10,9 +10,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The `diataxis` skill, copied from Josh Thomas: classifies, writes and
   reorganizes docs by Diátaxis type, and loads the pages of diataxis.fr it needs
   as references.
+- The `crafting-effective-readmes` skill, copied from Josh Thomas: writes or
+  improves a README matched to its audience and to the kind of project.
 
 ### Removed
 
+- The dependency on the `crafting-effective-readmes` plugin. The skill now ships
+  inside this plugin, so the `joshthomas-agent-skills` marketplace is no longer
+  needed. If you installed that plugin only for this one, uninstall it, or the
+  same skill loads twice.
 - The `documentation` skill, copied from Matteo Collina. `diataxis` replaces it:
   call `/documentation:diataxis` where you called `/documentation:documentation`.
 

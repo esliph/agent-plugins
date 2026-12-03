@@ -5,7 +5,6 @@
     "name": "Esliph",
     "email": "esliph.dev@gmail.com"
   },
-  "allowCrossMarketplaceDependenciesOn": ["joshthomas-agent-skills"],
   "plugins": [
     {
       "name": "engineering",
@@ -17,10 +16,7 @@
       "name": "documentation",
       "description": "Write documentation that works for its reader: a co-authoring workflow, the Diátaxis types, and audience-aware READMEs.",
       "version": "0.1.0",
-      "source": "./plugins/documentation/plugin",
-      "dependencies": [
-        { "name": "crafting-effective-readmes", "marketplace": "joshthomas-agent-skills" }
-      ]
+      "source": "./plugins/documentation/plugin"
     },
     {
       "name": "skill-design",

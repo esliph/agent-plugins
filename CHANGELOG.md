@@ -9,6 +9,12 @@ version.
 
 ## 2026-12-03
 
+### Removed
+
+- The `documentation` plugin's dependency on the `joshthomas-agent-skills`
+  marketplace: the `crafting-effective-readmes` skill is now copied into the
+  plugin, and the marketplace no longer allows dependencies on any other.
+
 ### Added
 
 - The `engineering` plugin. See
