@@ -43,7 +43,8 @@ A change that whoever uses a plugin can see goes in that plugin's
 to whoever wrote the skill, it does not belong there.
 
 The root `CHANGELOG.md` records changes to the marketplace itself: a plugin
-added, removed or renamed, or a new dependency on another marketplace.
+added, removed or renamed, or a new dependency on another marketplace. It has
+one section per date, newest first, because the marketplace has no version.
 
 ## Before you open a pull request
 
