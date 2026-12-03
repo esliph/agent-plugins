@@ -1,10 +1,9 @@
 {
   "enabledPlugins": {
-    "superpowers@claude-plugins-official": true,
-    "documentation@esliph": true,
+    "kanon@esliph": true,
     "engineering@esliph": true,
-    "skill-design@esliph": true,
-    "kanon@esliph": true
+    "documentation@esliph": true,
+    "skill-design@esliph": true
   },
   "extraKnownMarketplaces": {
     "esliph": {
