@@ -21,8 +21,11 @@ The plugin has no toolchain and needs nothing on the machine.
 
 ## Where the skills come from
 
-The three skills in this plugin are copies, kept as they were published, each
-with its license beside it:
+The three skills in this plugin come from other repositories, each with its
+license beside it. `doc-coauthoring` and `diataxis` are kept as they were
+published. `crafting-effective-readmes` is adapted: it reads the project before
+asking anything, and verifies the commands, paths and links a README cites
+before handing it over.
 
 | Skill                        | Source                                                                                                                                                         | License                           |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |

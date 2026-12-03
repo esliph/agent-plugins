@@ -7,7 +7,3 @@
 - **Wall of text** - Use headers, tables, lists
 - **Stale content** - Add "last reviewed" date
 - **Generic tone** - Write for YOUR audience
-
-## Prose Quality
-
-For general writing advice — clear prose, Orwell's and Strunk's rules, and AI patterns to avoid — use the `writing` skill.

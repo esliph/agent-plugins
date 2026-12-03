@@ -10,8 +10,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The `diataxis` skill, copied from Josh Thomas: classifies, writes and
   reorganizes docs by Diátaxis type, and loads the pages of diataxis.fr it needs
   as references.
-- The `crafting-effective-readmes` skill, copied from Josh Thomas: writes or
-  improves a README matched to its audience and to the kind of project.
+- The `crafting-effective-readmes` skill, adapted from Josh Thomas: writes or
+  improves a README matched to its audience and to the kind of project. It reads
+  the project before asking anything and asks only what the code does not
+  answer, then runs the commands and checks the paths and links the README
+  cites before handing it over, with a list of what was verified, what was not
+  and what it fixed.
 
 ### Removed
 
