@@ -17,11 +17,13 @@ Read the existing documents to learn, from the files and not from the defaults:
 - the language of the prose and the headings;
 - the scheme that gives each document its id.
 
-Write the new document in that form, with the next id the project's scheme gives. Never rename, reformat, translate or move an existing file, and never add the default fields to it.
+Adopting writes no document. When a document is written into an adopted corpus later, it follows the extract episode (a ledger row per fact, the internal-detail checklist in `references/extract.md`) and takes the form the existing documents have, with the next id the project's scheme gives. Never rename, reformat, translate or move an existing file, and never add the default fields to it.
 
 Place the declaration, the ledger, the question set and the disagreements **beside** the corpus and **outside** whatever directory is published, so a platform that indexes the published directory cannot reach a source path. Where the project's own layout does not make that place clear, ask.
 
-Existing documents have no ledger rows. Adopting reports how many documents are untraced and changes none of them. A document is traced the first time an episode touches it; until then review and drift list it as **untraced**, never as verified. Offer a full tracing pass in the report; run it only when asked.
+Existing documents have no ledger rows. Adopting reports how many documents are untraced and changes none of them. A section is traced the first time an episode touches it; until every section has a row, review and drift list the document as **untraced** or **partly traced** (naming the sections with no row), never as verified. Offer a full tracing pass in the report; run it only when asked.
+
+The full tracing pass, for each section of each existing document: look for the source that states the claim (the code, another document). With one, add the ledger row. A claim no source states gets no row and is listed in the report as unsourced; it stays in the document, untouched. A claim a source contradicts opens a disagreement and is not edited. The pass changes no document.
 
 The declaration records what was found: the published directory, the fields, the types, the language, the id scheme. It records what the project has, not what these defaults would have been.
 

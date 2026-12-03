@@ -4,7 +4,7 @@ Read the declared public surface in the code, then the behaviour behind it, and 
 
 ## Order
 
-1. **Read the declaration** for the surface to document and the artifact that defines it: an API specification, the screens, a CLI's help output. If the surface has no declaration, stop and ask (writing rule 1).
+1. **Read the declaration** for the surface to document and the artifact that defines it: an API specification, the screens, a CLI's help output. If the surface has no declaration, ask for it in one message (who uses it, what is public on it, what defines it, the protected rules already known) and write nothing until it is answered (writing rule 1). On the answer, record the surface in the declaration and carry on with this extraction: the person does not have to ask again.
 2. **Read that artifact**, then follow each public entry point to the behaviour behind it: validations, limits, states, messages. Read what the user meets: what they can do, what they are told, what refuses them.
 3. **Check every limit, threshold or refusal the user meets** against the declaration's protected list. One that is on the list is written only as the user sees it. One that is not on the list and could be protective is asked about: write nothing about its value or reason until the person answers, then record the answer in the declaration. Name it in the report as a question.
 

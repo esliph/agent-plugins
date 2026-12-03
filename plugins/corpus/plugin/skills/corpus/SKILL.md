@@ -37,13 +37,13 @@ Every episode applies these.
    - A limit, threshold or refusal that is not on the list and could be protective is asked about. Write nothing about it until the person answers, then record the answer in the declaration.
    - Whenever a person says a rule is protected or public, in any episode and whatever else they asked for, record it in the declaration in that run. Read the list first: add the rule unless the list names that very rule. A neighbouring rule does not cover it, and a claim that it is already covered is checked against the file, not assumed.
    - A rule the user meets that exists to run the service, not to guard it, is public surface and is documented in full, even when no screen shows its number: how long a room booking lasts, how many guests a room takes. A declaration that names the rule as not public wins. When it is unclear whether a limit guards anything, ask: never settle it by what the limit counts or measures.
-2. **The user's vocabulary first.** Where the product's own term differs from the one users say, the document gives both, so a search with either word finds it.
+2. **The user's vocabulary first.** Where the product's own term differs from the one users say, the document gives both, so a search with either word finds it. The users' word comes from a source: existing documentation, a real question or an interviewee. A word no source gives is not added, and the report never calls it a word users say.
 3. **One subject per document, and each stands alone.** It names the product area it is about and never relies on "see above" or on another document being retrieved with it.
 4. **Every fact is traced in the ledger.** A fact with no source is not written.
 5. **A disagreement is recorded, not written.** While it is open, the document states neither claim, and the report names it.
 6. **Never invent.** A gap stays a gap, reported, until a source fills it.
 
-Before a document is saved, read it against the internal-detail checklist in the extract reference: no table, class, module, flag or internal endpoint name, no file path, no security or anti-fraud rule.
+Before a document is saved, read it against the internal-detail checklist in the extract reference, which is the full list: no table, column, class, function, constant, module, message-key, flag or internal endpoint name, no file path, nothing of a protected rule or of a limit awaiting an answer, nothing outside the declared surface, in the body, the title, the headings, the frontmatter or an example.
 
 ## The artifacts
 
@@ -77,8 +77,8 @@ corpus/
 
 - `Kind` is `code`, `document`, `interview` or `decision`.
 - `Source` is the file (with its repository when not this one), the document's path, or a role.
-- `Anchor` is the named symbol for code (a function, constant, route, message key or configuration key; a value with no name falls back to the file), and the disagreement id for a decision. Never a line range, so edits around the symbol do not invalidate the row.
-- `At` is a commit hash, `pending`, or a date for an interview or a decision. `pending` marks a fact read from code that is not committed yet. Never write `HEAD`'s hash or an invented one for it.
+- `Anchor` is the named symbol for code (a function, constant, route, message key or configuration key; a value with no name falls back to the file), the heading of the section the fact is read from for a document, the question put to the interviewee in a few words for an interview, and the disagreement id for a decision. Never a line range, so edits around the symbol do not invalidate the row.
+- `At` is the commit hash of the source file for code and for a document, a date for an interview or a decision, or `pending`. `pending` marks a fact read from a file that is not committed yet, code or document. Never write `HEAD`'s hash or an invented one for it.
 
 **Question set.** A top-level YAML list. Keys: `id` (`Q-001`, `Q-002`…), `text`, `origin` (`"<channel>, <YYYY-MM-DD>"`, never a person), `surface`, `answered_by` (document ids), `status` (`answered`, `partial`, `gap` or `unreviewed`). A question the corpus's author wrote has the channel `authored`.
 
@@ -88,7 +88,7 @@ corpus/
 
 A disagreement is opened when two sources state different things about the same fact: the code and a document, two documents, a document and an interviewee. The entry holds both claims with their sources, the documents and questions it blocks, and the status `open`. The product may have a bug; the agent should answer neither version with confidence.
 
-While it is open, the documents it blocks state neither claim, and the report names it.
+While it is open, the documents it blocks state neither claim, and the report names it. A fact that rests on the disputed anchor is blocked too, wherever it is written, such as a length or a count derived from it. When such a fact cannot be separated from the dispute, the report names it for a person.
 
 It is settled only when a person says which claim stands. The entry then gets `settled`, that person's role and the date, and the standing claim. The skill writes the standing claim into the documents with a ledger row of kind `decision`: the settler's role as `Source`, the disagreement id as `Anchor`, the date as `At`. When the claim that stands came from code or a document, that source's own row stays beside the decision row, so a later change to it is found by drift and sent back to a person. A person may settle one during any episode.
 
@@ -105,7 +105,7 @@ The skill never settles a disagreement on its own. Fixing the product, or the so
 
 ## Episodes
 
-One run does the episode that was asked for. When it ends, report and offer the next episode; do not start it unasked. Read only the reference of the episode in play.
+One run does the episode that was asked for. When it ends, report and offer the next episode; do not start it unasked. Read the reference of the episode in play, and any reference it points to.
 
 | Episode | When it happens | Reference |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ One run does the episode that was asked for. When it ends, report and offer the 
 
 ## The report
 
-Every run ends with a short report: files written, facts traced, gaps, disagreements opened or settled, and what a person must do next. A document that has no ledger rows is reported as untraced, never as verified.
+Every run ends with a short report: files written, facts traced, gaps, disagreements opened or settled, and what a person must do next. A document that has no ledger rows is reported as untraced, and one that has rows for only some of its sections as partly traced, naming the sections with none; neither is reported as verified.
 
 ## Never
 

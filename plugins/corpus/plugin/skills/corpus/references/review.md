@@ -15,7 +15,7 @@ The review asks one thing of every question in the set: does the corpus answer i
 
 Read each document that answers a question against the internal-detail checklist in `references/extract.md`. A document that fails it is reported, with the line, as one to fix. Do not edit it.
 
-A document with no ledger rows is reported as untraced and is not treated as verified.
+A document with no ledger rows is reported as untraced, and one with rows for only some sections as partly traced; neither is treated as verified.
 
 ## The question set
 

@@ -10,7 +10,7 @@ Support tickets, issues, forum posts, FAQs, chat logs, and an interview with who
 
 1. Read the source one item at a time.
 2. **Remove personal data, keep the words.** Personal data is anything that identifies a person: names, email addresses, phone numbers, card or account numbers, addresses, an organisation or employer named beside a person. Drop it from the text and from the origin. Everything else stays exactly as the user wrote it, including the slang, the wrong term and the product's name as the user says it. Never tidy a question into the corpus's vocabulary: the gap between the two is what the review looks for.
-3. **One entry per distinct question.** Two tickets that ask the same thing in different words make one entry, whose `text` keeps the clearest real wording. A ticket with two questions makes two entries.
+3. **One entry per distinct question.** Two tickets that ask the same thing in different words make one entry, whose `text` keeps the clearest real wording. When another wording names the thing with a different word, add that wording to `text` after the first, separated by ` / `, so the review sees every word users used. A ticket with two questions makes two entries.
 4. **Set the origin** to the channel and the date, `"<channel>, <YYYY-MM-DD>"`, never the person. The channel is a kind (`support ticket`, `issue`, `forum`), not a name or an address.
 5. **Set the surface** from the declaration. A developer's question about an error code or a parameter belongs to the API surface; a question about what a screen says belongs to the application surface. When a question fits none, leave it for a person to place.
 6. **New entries are `unreviewed`**, with an empty `answered_by`.
