@@ -52,7 +52,7 @@ The code that appears in a plan or a spec is real code: whoever executes the pla
 - When the plan chooses something non-obvious (algorithm, structure, layout, constant), write the reason in the task, next to the block. That way the implementer records it in the code instead of losing it.
 - If the plan asks for public API documentation, say what it needs to cover (errors, side effects, preconditions).
 
-**Delegating code writing.** Copy the "Delegation summary" of each applicable topic into the task text. Without it, the agent receiving the task uses its own default, which tends toward uniform spacing and echo comments.
+**Delegating code writing.** Copy the "Delegation summary" of each applicable topic into the task text. Without it, the agent receiving the task uses its own default, which tends toward uniform spacing and echo comments. Neither the summary nor the whole skill in the agent's context makes it apply the rules reliably when its main job is something else: before using the code it returns, review it with the review checklist of each applicable topic, by a reviewer other than its writer when the environment allows it.
 
 **Executing a plan task.** The plan rules the behaviour, not the style. If the plan's block breaks a rule of this skill, do not copy it; apply the rule.
 

@@ -52,6 +52,8 @@ Architecture without constraints becomes opinion. Before recommending, check whe
 
 Ask only what changes the recommendation, and at most three questions at a time. If the request is clear enough for a useful answer, answer right away and state the assumptions made in one line ("I assumed ~10⁵ records processed in batch; if access is individual per request, the conclusion changes"). When there is code, read all of it before judging: most review mistakes come from inferring the structure from a fragment.
 
+**Follow the real consumer.** A function that the request, a review or a report names is where the reading starts, not the path that matters. Before recommending a change or fixing the scope of a fix, name the code that really reaches that point — the handler, the job, the code a user of the component writes — and follow its call to the cost or the guarantee, citing each hop. A recommendation built from the named function alone covers the path its author measured, which is not necessarily the one consumers take.
+
 ## 4. Validate before delivering (red team)
 
 Every standard or deep recommendation goes through these four questions. They exist because the most common mistake in architecture is the decision that looks obvious for lack of a well-formulated alternative.
@@ -62,6 +64,8 @@ Every standard or deep recommendation goes through these four questions. They ex
 4. **What here is fact, inference or hypothesis?** Performance claims without measurement are hypotheses and must be labeled as such, together with the experiment that would confirm them.
 
 If one of the answers weakens the recommendation, adjust the recommendation — don't hide the weakness.
+
+Whoever made the recommendation is anchored on it. At standard or deep depth, run these questions as an independent read whenever the environment allows it (section 8).
 
 ## 5. Answer structure
 
@@ -103,3 +107,12 @@ These principles are the tie-breaker when the flows don't decide on their own. T
 - **Confusing decoupling with indirection.** An interface with a single implementation and a single consumer usually couples just as much and costs more.
 - **A review that lists everything.** Ten findings of equal weight hide the two that matter. Prioritize by impact and say what can wait.
 - **Optimizing without a profile.** Propose measurement before the change, unless the cost is evident from the structure (e.g.: allocation inside a hot loop).
+
+## 8. Delegate the steps that read a lot or must not be anchored
+
+The method runs in the session that talks with the user and decides. When the environment can hand a step to a subagent, two kinds of step do better outside that session:
+
+- **Reading that would flood the context.** Reading everything before judging (flow B, step 1), finding the consumers (flow C, step 1, and section 3), locating and measuring a cost (flow D, steps 2 to 4 and 6), reconstructing an original decision (flow F, step 1). Hand over the question and the scope, and ask for a short report back: each line cited as `file:line` and labeled fact, inference or hypothesis, with no raw tool output. The reader describes and measures; the judgment stays here.
+- **Reads that must not be anchored on the author.** The red team of a standard or deep recommendation (section 4; flow A, step 5), the review of an artifact this session wrote or decided (flow B), and a consumer's attempt to use a proposed contract (flow C, steps 4 and 8). Hand over the problem, the constraints and the material to judge: the recommendation, the artifact or the public surface. Withhold the reasoning that produced it: the criteria and their weights, the rejected alternatives, earlier drafts, your opinion of the artifact and, for a contract, the implementation. A reader given the reasoning tends to confirm it.
+
+What stays here: classifying the request, the criteria, the decision, the conversation with the user, and weighing what comes back. A delegate's report is evidence, not a verdict. Say in the answer which conclusions came from an independent read. Where the environment cannot delegate, run the step here and say that the read was not independent.

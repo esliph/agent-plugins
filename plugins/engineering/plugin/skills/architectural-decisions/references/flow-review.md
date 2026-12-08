@@ -55,6 +55,15 @@ State explicitly which decisions are correct and why. This is not courtesy: it p
 
 Order: what to fix now, what to plan, what to leave. If there is a larger implied refactoring, route it to flow F (evolution) instead of dumping it into the review.
 
+### Plans and specs with literal code
+
+Whoever executes a plan copies its code blocks and runs its commands as written. Read such material as a program that has not run yet, on top of the lenses:
+
+- Check each test the plan writes against the plan's own code, step by step, mentally or by running it, and check the counts and results the plan says to expect.
+- Follow each contract, command and piece of state a task produces to the task or module that consumes it, however many tasks later.
+
+A step that cannot pass as written is a finding of its own; the calibration table below gives its severity.
+
 ## Output
 
 - **Quick** (small snippet): verdict in one sentence, 1–3 main findings with fixes, what is good.
@@ -69,3 +78,4 @@ Order: what to fix now, what to plan, what to leave. If there is a larger implie
 | Chained `filter().map()` over 10⁵ items on every request       | Important                                | Two intermediate collections per call; GC pressure visible as latency spikes          |
 | Fluent builder that allows `build()` without a required field  | Important                                | Invalid state representable; error only at runtime                                    |
 | Unclear variable name                                          | Outside the architecture review          | Unless it hides a wrong responsibility                                                |
+| Plan step whose test cannot pass against the plan's own code   | Critical (Important if only a count or a fixture is wrong) | Execution stops there, or a contract defect passes as green                 |

@@ -7,6 +7,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- `architectural-decisions` says which steps to hand to a subagent when the
+  environment allows it: reading that would flood the context, and reads that
+  must not be anchored on the author (the red team, the review of the session's
+  own artifact, a consumer's attempt to use a proposed contract), with what to
+  send and what to withhold. It also follows the real consumer of a named
+  function before recommending a change, and reviews a plan with literal code by
+  checking its tests against its own code.
+- `code-style` has code that a delegate returns reviewed before it is used:
+  having the rules in the delegate's context does not make it apply them.
 - `code-style` puts more blank lines in a function body. The lines that feed a
   multi-line scope are now a step of their own, with a blank line before the
   scope instead of glued to it. Two or more declarations in a row, or one read

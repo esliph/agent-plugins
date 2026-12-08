@@ -47,7 +47,7 @@ When it helps, show a short code sketch of each alternative at the point where t
 
 Pick one. If there is a real tie, say which fact would break it and how to obtain it (measure, ask a consumer, prototype).
 
-Apply the four questions from section 4 of SKILL.md. In decisions with a performance hypothesis, include the minimal experiment that confirms it (see `flow-performance.md` §4).
+Apply the four questions from section 4 of SKILL.md; at standard or deep depth, as an independent read when the environment allows it (SKILL.md section 8). In decisions with a performance hypothesis, include the minimal experiment that confirms it (see `flow-performance.md` §4).
 
 ### 6. Record the revisit conditions
 
