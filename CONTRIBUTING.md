@@ -16,7 +16,8 @@ tasks.
    `name`, `version` and `description`.
 2. Put what the plugin ships beside it, inside `plugin/`: one folder per skill
    under `plugin/skills/`, each with a `SKILL.md` and, when it needs more, a
-   `references/` folder.
+   `references/` folder; and one file per subagent under `plugin/agents/`,
+   named `<agent>.md`.
 3. Write `plugins/<name>/README.md` for whoever installs the plugin: what each
    skill is for and how to install it.
 4. Create `plugins/<name>/CHANGELOG.md` with an `[Unreleased]` section that
