@@ -1,5 +1,8 @@
 {
   "name": "documentation",
   "version": "0.2.0",
+  "author": {
+    "name": "Esliph"
+  },
   "description": "Write documentation that works for its reader: a co-authoring workflow, the Diátaxis types, and audience-aware READMEs."
 }

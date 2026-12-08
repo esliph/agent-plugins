@@ -1,5 +1,8 @@
 {
   "name": "engineering",
   "version": "0.1.0",
+  "author": {
+    "name": "Esliph"
+  },
   "description": "An engineering method as skills: architectural decisions and code style at the syntax level."
 }
