@@ -5,6 +5,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- `code-style` puts more blank lines in a function body. The lines that feed a
+  multi-line scope are now a step of their own, with a blank line before the
+  scope instead of glued to it. Two or more declarations in a row, or one read
+  by several statements, end with a blank line. `return`, `throw`, `continue`
+  and `break` get a blank line before them unless their scope holds only one
+  or two statements. The rules no longer relax inside nested blocks.
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
