@@ -5,6 +5,34 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- The `contract-consumer` agent: a blind consumer of a proposed API. Given only
+  the public surface and a consumer's task, it writes the consumer's code, tries
+  to misuse the API, and reports what it had to guess and which misuse passes
+  without warning.
+- The `style-reviewer` agent: reviews the changed lines of a diff against
+  `code-style` and returns, by file, each broken rule by name with its concrete
+  fix, structure before cosmetics. It never edits files.
+- The `decision-critic` agent: an independent red team of a recommendation.
+  Given the problem, the constraints and the recommendation, but not the
+  reasoning behind it, it returns a verdict (keep, adjust or reverse) with at
+  most five objections ranked by impact.
+- The `code-mapper` agent: maps a scope of code for the main session (modules
+  and entry points, the dependency graph, declared against real responsibility,
+  and the real consumer's call path, each cited as `file:line`) in at most 60
+  lines. It describes and never judges.
+- The `performance-investigator` agent: investigates a slow path and returns
+  only the conclusion (where the cost is, ranked hypotheses, the experiment
+  and, when the brief authorizes running it, the numbers with spread and
+  environment). It never applies the optimization.
+- The `architecture-reviewer` agent: applies the review flow of
+  `architectural-decisions` to an existing diff, pull request, module or plan,
+  given the artifact and the goal of the change but not the caller's opinion of
+  it. It returns at most about ten findings by severity, each with `file:line`
+  evidence, why it matters and the smallest fix, then what is good and the
+  order of action. It never edits files.
+
 ### Changed
 
 - `architectural-decisions` says which steps to hand to a subagent when the
